@@ -1,6 +1,6 @@
 def sum_numbers(start, end):
   """
-  1 から end まで加算する関数
+  1 から end まで加算する関数ですです
   """
   total = 0  # 変数 total を初期化
   for i in range(start, end + 1):  # 1 から end までの値をループで処理
